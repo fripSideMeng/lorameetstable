@@ -1,4 +1,4 @@
-# Table structure pretraining + role-vector LoRA for CTA / CPA
+# Table structure pretraining + role-vector LoRA
 
 Three stages, run in order by `run.sh`:
 
@@ -27,7 +27,7 @@ cta_sotab_full/{train_pool,val}.jsonl   cpa_sotab_full/{train_pool,val}.jsonl
 cta_mmtu/test.jsonl  cpa_mmtu/test.jsonl  cta/test.jsonl  cpa/test.jsonl
 ```
 
-Every row has `id`, `task` (`cta` / `cpa`), `input` (the prompt with a Markdown table), `target`
+Every row has `id`, `task`, `input` (the prompt with a Markdown table), `target`
 (the JSON answer), optional `accept`, and `meta` (`meta.label` for T2D).
 
 ## Launch
